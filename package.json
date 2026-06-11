@@ -1,0 +1,38 @@
+{
+  "name": "@kongenlabs/sdk",
+  "version": "1.0.0",
+  "description": "Kongen Labs Pattern Intelligence SDK — cross-domain pattern transfer and LLM reasoning regime detection",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "node --test dist/test.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "kongen",
+    "pattern-intelligence",
+    "cross-domain-transfer",
+    "llm",
+    "reasoning-regimes",
+    "morphogenetic",
+    "reaction-diffusion"
+  ],
+  "author": "Kongen Labs <hello@kongenlabs.life>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kongen-labs/kongen-sdk-ts"
+  },
+  "homepage": "https://kongenlabs.life",
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "typescript": "^6.0.2"
+  }
+}
